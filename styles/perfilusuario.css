@@ -1,22 +1,217 @@
+body {
+    font-family: outfit, sans-serif;
+}
+
+/* PERFIL */
+.foto {
+    object-fit: cover;
+    border: 3px solid rgba(168, 85, 247, 0.60);
+}
+
+h1 {
+    font-size: 20px;
+    margin-right: 20px;
+}
+
+.badge {
+    text-transform: uppercase;
+    font-size: 12px;
+    padding: 5px 12px;
+    border-radius: 50rem !important;
+}
+
+.bg-success-subtle {
+    color: #22C55E;
+    background-color: rgba(34, 197, 94, 0.15) !important;
+    border: 1px solid rgba(34, 197, 94, 0.4) !important;
+}
+
+.bg-purple-subtle {
+    color: #C084FC;
+    background-color: rgba(168, 85, 247, 0.15) !important;
+    border: 1px solid rgba(168, 85, 247, 0.4) !important;
+}
+
+.btn-primary {
+    border: none;
+    background-image: linear-gradient(to bottom right, #590e41, #c084fc);
+    border-radius: 12px;
+    font-size: 14px;
+    padding: 6px 18px;
+    margin-right: 10px;
+}
+
+.btn-outline-secondary {
+    color: #C084FC;
+    border: 1px solid #A855F7;
+    background-color: transparent;
+    border-radius: 12px;
+    font-size: 14px;
+    padding: 6px 18px;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #A855F7;
+    border: none;
+}
+
+.description {
+    color: #8A6A94;
+}
+
+.fw-bold {
+    text-align: center;
+}
+
+/* NAV */
+/* enlaces inactivos */
+.nav-underline .nav-link {
+    color: #8A6A94;
+    border-bottom-color: transparent;
+}
+
+.nav-underline .nav-link:hover {
+    color: #590E41;
+}
+
+/* pestaña seleccionada */
+.nav-underline .nav-link.active {
+    color: #f0e6f6 !important;
+    border-bottom: 3px solid !important;
+    border-image: linear-gradient(to right, #590e41, #c084fc) 1 !important;
+}
+
+/* MAIN */
 .text-purple {
     color: #C084FC;
 }
 
-h2{
+h2 {
     text-transform: uppercase;
     color: #C084FC;
-    font-size: medium;
+    font-size: 14px;
+    letter-spacing: 12%;
+    font-weight: bold;
 }
 
-.mas{
+.mas {
     color: #A855F7;
     text-decoration: none;
 }
 
-.año-review{
+.usuario {
+  border: 2px solid transparent; /* reserva el espacio del borde */
+}
+
+.usuario:hover {
+  border-color: #A855F7;
+}
+/* CANCIONES */
+.item-card {
+    width: 150px;
+    cursor: pointer;
+}
+
+.item-card img {
+    width: 100%;
+    object-fit: cover;
+}
+
+/* --- capa superpuesta (overlay) --- */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(13, 6, 20, 0) 0%, rgba(13, 6, 20, 2) 100%);
+    opacity: 0; /* Oculto por defecto */
+    /* items esquina inferior izquierda */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding: 8px;
+    text-align: left;
+}
+
+/* mostrar capa */
+.item-card:hover .overlay {
+    opacity: 1;
+}
+
+.overlay-title {
+    font-size: 11px;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 2px;
+}
+
+.overlay-subtitle {
+    font-size: 10px;
+    color: #c4a8da;
+    line-height: 1;
+}
+
+/* ACTIVIDAD RECIENTE */
+.stars {
+    font-size: 14px;
+    line-height: 1;
+    letter-spacing: 1px;
+}
+
+.star-green {
+    color: #22C55E;
+}
+
+.star-gray {
+    color: #4b5563;
+}
+
+/* REVIEWS */
+.año-review {
     color: #8A6A94;
 }
 
-.datos{
+.estrellas {
+    color: #22C55E;
+}
+
+.datos {
     color: #590E41;
+}
+
+.descrip-review {
+    color: #c4a8da;
+    font-size: 17px;
+}
+
+.opinion {
+    color: #8A6A94;
+    margin-top: -10px;
+    margin-bottom: 4px;
+}
+
+/* VALORACIONES */
+.progress-bar {
+    background-image: linear-gradient(to right, #590e41, #C084FC) !important;
+    border-radius: 50rem !important;
+}
+
+.progress {
+    background-color: rgba(89, 14, 65, 0.25) !important; 
+    border-radius: 50rem !important; 
+}
+
+/* ACTIIVIDAD TABLA */
+.list-group-item {
+    color: #8A6A94;
+    background: none;
+    border: none;
+    margin-left: -15px;
+}
+
+.num {
+    color: #c4a8da;
+    font-weight: bold;
 }
