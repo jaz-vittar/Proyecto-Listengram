@@ -3,3 +3,10 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+/* COLOR FONDO */
+
+body {
+    background-color: #0a0110;
+    color: #ffffff;
+}

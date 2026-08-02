@@ -1,0 +1,159 @@
+body {
+    font-family: "Outfit", sans-serif;
+}
+
+
+/* CAROUSEL */
+
+.carousel {
+    width: 70%;
+    margin: auto;
+    border-radius: 20px;
+}
+
+.carousel-item {
+    height: 380px;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carousel-item img {
+    filter: brightness(.45);
+    border-radius: 20px;
+}
+
+.img-banner-billie {
+    object-position: center 13%;
+}
+
+.img-banner-theweeknd {
+    object-position: center 68%;
+}
+
+.img-banner-articmonkeys {
+    object-position: center 33%;
+}
+
+/* Banner texto y botones */
+
+.carousel-caption {
+    left: 2%;
+}
+
+.carousel-caption h2{
+    font-weight: 900;
+    font-size: 3.2rem;
+}
+
+.badge {
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 20px;
+    background: rgb(89, 14, 65);
+}
+
+.bi {
+    color: rgb(192, 80, 144);
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.puntuacion {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.reseñas {
+    color: #bdbdbd;
+    font-size: 0.8rem;
+    opacity: 0.6;
+}
+
+.banner-botones {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.banner-botones .bi {
+    color: white;
+}
+
+.banner-botones button {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 20px;
+}
+
+.btn-verperfil {
+    background: rgb(89, 14, 65);
+    color: rgb(240, 230, 246);
+    border: none;
+    transition: opacity 0.7s ease;
+}
+
+.btn-verperfil:hover {
+    background: rgb(89, 14, 65);
+    color: rgb(240, 230, 246);
+    opacity: 90%;
+}
+
+.btn-verperfil:active, .btn-verperfil:focus {
+    background: rgb(89, 14, 65) !important;
+}
+
+.btn-puntuar {
+    background-color: transparent;
+    transition: 0.7s ease;
+    border-color: rgba(255, 255, 255, 0.24);
+}
+
+.btn-puntuar:hover {
+    background: rgba(255, 255, 255, 0.082);
+    color: white;
+    border-color: white;
+}
+
+/* efecto del carousel */
+
+.carousel-fade .carousel-item {
+    transition: opacity 1.2s ease-in-out;
+}
+
+/* controles del carousel */
+
+.carousel-indicators {
+    justify-content: flex-end;
+    margin: 0;
+    margin-right: 25px;
+    bottom: 20px;
+    gap: 2px;
+}
+
+.carousel-indicators button {
+    width: 8px !important;
+    height: 8px !important;
+    border-radius: 50% !important;
+    background-color: rgba(255,255,255,0.4) !important;
+    border: none !important;
+    transition: all 0.3s ease;
+}
+
+.carousel-indicators .active {
+    width: 24px !important;
+    border-radius: 8px !important;
+    background-color: rgb(89, 14, 65) !important;
+}
