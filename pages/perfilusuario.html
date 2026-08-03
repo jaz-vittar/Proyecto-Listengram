@@ -10,6 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="../styles/estilos.css">
     <link rel="stylesheet" href="../styles/perfilusuario.css">
 </head>
@@ -34,7 +35,7 @@
                 </div>
                 <div class="col-auto">
                     <button class="btn btn-primary">Seguir</button>
-                    <button class="btn btn-outline-secondary">Mensaje</button>
+                    <button class="btn btn-outline-secondary btn-violeta">Mensaje</button>
                 </div>
             </div>
             <!-- DATOS NUMÉRICOS -->
@@ -555,7 +556,7 @@
                             </div>
                         </div>
                         <div class="text-center mt-4">
-                            <button class="btn btn-outline-secondary">Cargar actividad anterior</button>
+                            <button class="btn btn-outline-secondary btn-violeta">Cargar actividad anterior</button>
                         </div>
                     </section>
                     <aside class="col-lg-3 ms-auto ps-lg-3">
@@ -1274,8 +1275,356 @@
 
             <!-- PESTAÑA 5: WATCHLIST -->
             <div class="tab-pane fade" id="tab-watchlist" role="tabpanel" aria-labelledby="watchlist-tab">
-                <h3 class="h5">Todas las canciones</h3>
-                <!-- Lista detallada de reviews -->
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <span class="text-review">15 canciones en tu lista</span>
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="btn btn-outline-secondary btn-violeta">+ Agregar canción</button>
+                    </div>
+                </div>
+                <div class="d-flex flex-wrap gap-3 grid-canciones">
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/dinner party.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/0kmH5EWFvXs8l2rqZ3EC1w?si=404e996828ac4538"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/NEpnLt-SN_A?si=0m4gV2B9uhxYOjki"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Pretty</span>
+                        <small class="datos d-block">Niall Horan</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/konnakol.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/15tkKpcwBE3XJhaBdLPBKJ?si=a8679d95936f4fd5"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/LoElk8clGVg?si=9xcwzsnynfeHLCN5"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Die For Me</span>
+                        <small class="datos d-block">ZAYN</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/mitam.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/2UFOh8iMQ2DON7sl3lqGJH?si=a41ec24c75d44bf6"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/fwfVwqIeObE?si=efFfLZ4ZkQySoq6N"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Long Way Down</span>
+                        <small class="datos d-block">One Direction</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/eics fwd.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/27Jko74ZSVY1kwt0vMY6Pu?si=ff3c8ed6be0f4db5"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/60lgs2aaiRo?si=Z97R4PHs6j94N5E0"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">opposite</span>
+                        <small class="datos d-block">Sabrina Carpenter</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/sns.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/1Y66A5zH3iPOWCDIuSDQR5?si=8f4d83b265b94eda"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/a3812_ZNUP0?si=xEEZXCjMFsPo4jS_"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Bad Reviews</span>
+                        <small class="datos d-block">Sabrina Carpenter</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/mbf.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/55mSczJe2xInDWNT2mPaOC?si=ae2ce63cbe1c4f1f"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/KbzNB2sRnVQ?si=mGsCcBeDvXJ_x8rv"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">My Man on Willpower</span>
+                        <small class="datos d-block">Sabrina Carpenter</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/manchild.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/42UBPzRMh5yyz0EDPr6fr1?si=f9960df8ff9540aa"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/aSugSGCC12I?si=lFlJH3JV_tHwfxEP"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Manchild</span>
+                        <small class="datos d-block">Sabrina Carpenter</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/fruitcake.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/7g5DlwyMdGDvcExDg5H2BA?si=f920c462fb224d37"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/1pbxeU9cuHM?si=hnnpxQm8rnZ_uSrZ"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">white xmas</span>
+                        <small class="datos d-block">Sabrina Carpenter</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/harry's house.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/4j6kId9QIqhoXvqHKgSKa0?si=49ac0bf431344ef5"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/95pX92cUwV8?si=Y191RHMGlDeiCwG6"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Grapejuice</span>
+                        <small class="datos d-block">Harry Styles</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/hdigh.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/0yh8sk0QH5c0syf2PfIwet?si=b4a464de93ad44fe"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/u_S9vNjobKo?si=CJ2QWumhIrcDLNDi"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Lazy</span>
+                        <small class="datos d-block">Louis Tomlinson</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/hs1.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/5LABCxgmP7DATATIJXOh6n?si=22a38704af9440a1"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/5bRDGQAUag8?si=Xt8Q5S8s-Wo6XWum"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Ever Since New York</span>
+                        <small class="datos d-block">Harry Styles</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/lp1.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/2uAX7DbFp5GWCkE1bpkUn4?si=eddcbb77f28e4486"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/2WgOmkXHXjY?si=uGwh0EPYcTBYjcrU"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Remember</span>
+                        <small class="datos d-block">Liam Payne</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/midnight memories.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/2Jfsw01CDT5XetSFROs9v5?si=16693427870d4633"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/CuzYCpowLcc?si=PceWh8MbT1wNse2w"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Something Great</span>
+                        <small class="datos d-block">One Direction</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/ruts.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/4266h07udCdZ83jswW10IG?si=c83d559203d548b0"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/ohB4TUhcc_0?si=AyyjtRRP8LlCyhMC"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Stardust</span>
+                        <small class="datos d-block">ZAYN</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/tmh.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/32HwMdkZuUmHg9uznhs9xM?si=0d81182ae8f44d84"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/e7RhImg2DN0?si=_8pwf39GQikHHCvi"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Loved You First</span>
+                        <small class="datos d-block">One Direction</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/walls.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/1yEqyvgLgjS4v5GriAevCh?si=5c3608eef4f041fb"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/56OlKB5OhcA?si=Qj95jqB50biywGW8"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Fearless</span>
+                        <small class="datos d-block">Louis Tomlinson</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/kisco.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/3QuRLv8zkIYH31O5VgEpmo?si=e3745e3af4ab4260"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/JmpxAej67qc?si=Xt9R7lTsdB5DHyD-"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Carla's Song</span>
+                        <small class="datos d-block">Harry Styles</small>
+                    </div>
+                    <div class="item-card">
+                        <div class="img-wrapper position-relative overflow-hidden rounded">
+                            <img src="../assets/img/if.jpg" class="img-fluid" alt="Portada">
+                            <div class="overlay overlay-center">
+                                <div class="music">
+                                    <a href="https://open.spotify.com/intl-es/track/6CJLdpuz4utMTypcE8kUG3?si=083d5a715b0048a2"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-spotify"></i>
+                                    </a>
+                                    <a href="https://youtu.be/EB32NhsQGJA?si=ZZIlLdKsG3Gtj07P"
+                                        target="_blank" class="btn btn-outline-secondary">
+                                        <i class="bi bi-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="fw-semibold d-block mt-2">Good Years</span>
+                        <small class="datos d-block">ZAYN</small>
+                    </div>
+                </div>
             </div>
 
             <!-- PESTAÑA 6: LIKES -->
