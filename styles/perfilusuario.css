@@ -51,8 +51,9 @@ h1 {
 }
 
 .btn-outline-secondary:hover {
-    background-color: #A855F7;
-    border: none;
+    color: #C084FC;
+    background-color: rgba(169, 85, 247, 0.229);
+    border: 1px solid #A855F7;
 }
 
 .description {
@@ -101,11 +102,13 @@ h2 {
 
 .usuario {
   border: 2px solid transparent; /* reserva el espacio del borde */
+  width: 40px;
 }
 
 .usuario:hover {
   border-color: #A855F7;
 }
+
 /* CANCIONES */
 .item-card {
     width: 150px;
@@ -236,6 +239,32 @@ h2 {
 }
 
 .btn-sort:hover {
-    background-color: #A855F7;
-    border: none;
+    color: #d8b4fe;
+    background-color: rgba(169, 85, 247, 0.229);
+    border: 1px solid #A855F7;
+}
+
+/* MAIN TAB ACTIVIDAD*/
+.user-name{
+    color: #C084FC;
+}
+
+.activity-text{
+    color: #8A6A94;
+}
+
+/* fondo intercalado */
+/* estilo base para todas las tarjetas (transparente por defecto) */
+.activity-card {
+    font-size: 0.9rem;
+    transition: background-color 0.2s ease;
+}
+
+/* solo tarjetas impares tendrán el background */
+.activity-card:nth-child(odd) {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.activity-card:hover {
+    background-color: rgba(255, 255, 255, 0.06);
 }
