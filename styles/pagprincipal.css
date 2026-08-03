@@ -2,7 +2,36 @@ body {
     font-family: "Outfit", sans-serif;
 }
 
+.section-header {
+    width: 70%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
 
+.section-header h2 {
+    color: #f0e6f6;
+    font-weight: 800;
+    font-size:20px;
+}
+
+.section-header a {
+    color: rgb(139, 33, 101);
+    font-weight: 500;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.section-header .bi {
+    color: rgb(139, 33, 101) !important;
+    font-size: 12px;
+}
+
+.section-header a:hover {
+    opacity: 80%;
+}
 /* CAROUSEL */
 
 .carousel {
@@ -157,3 +186,4 @@ body {
     border-radius: 8px !important;
     background-color: rgb(89, 14, 65) !important;
 }
+
