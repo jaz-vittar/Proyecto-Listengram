@@ -230,7 +230,7 @@ h2 {
     margin: 1.5rem 0;
 }
 
-.btn-sort {
+.btn-sort.active{
     background-color: rgba(168, 85, 247, 0.3);
     color: #d8b4fe;
     border: 1.5px solid #A855F7;
@@ -267,4 +267,27 @@ h2 {
 
 .activity-card:hover {
     background-color: rgba(255, 255, 255, 0.06);
+}
+
+/* MAIN TAB MÚSICA */
+.img-wrapper img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.btn-sort{
+    background-color: transparent;
+    color: #8A6A94;
+    border: none;
+    font-size: 12px;
+    border-radius: 10px;
+}
+
+.grid-canciones {
+    display: grid !important;
+    grid-template-columns: repeat(9, 1fr);
+}
+
+.item-card {
+    width: 100%;
 }
