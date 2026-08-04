@@ -287,3 +287,59 @@ section {
 }
 
 
+/* CAROUSEL GENEROS DESTACADOS */
+
+#carouselExampleFade {
+    background: #1a0520;
+}
+
+.contenedor-generos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.genero-contenedor h3 {
+    font-size: 16px;
+    color: white;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bi-circle-fill {
+    font-size: 8px;
+    color: #e02484;
+}
+
+.genero-contenedor button {
+    text-align: center;
+}
+
+/* IMAGENES DEL CAROUSEL */
+
+.imagenes-carousel-gd {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    padding: 5px;
+}
+
+.imagenes-carousel-gd img {
+    width: 100%;
+    height: 100%;
+    filter: none;
+    border-radius: 0;
+    transition: transform .3s ease, filter .3s ease;
+}
+
+.imagenes-carousel-gd a {
+    display: block;
+    overflow: hidden;
+}
+
+.imagenes-carousel-gd img:hover {
+    transform: scale(1.08);
+    filter: brightness(.75);
+}
