@@ -101,12 +101,13 @@ h2 {
 }
 
 .usuario {
-  border: 2px solid transparent; /* reserva el espacio del borde */
-  width: 40px;
+    border: 3px solid transparent;
+    /* reserva el espacio del borde */
+    width: 40px;
 }
 
 .usuario:hover {
-  border-color: #A855F7;
+    border-color: #A855F7;
 }
 
 /* CANCIONES */
@@ -128,7 +129,8 @@ h2 {
     width: 100%;
     height: 100%;
     background: linear-gradient(to bottom, rgba(13, 6, 20, 0) 0%, rgba(13, 6, 20, 2) 100%);
-    opacity: 0; /* Oculto por defecto */
+    opacity: 0;
+    /* Oculto por defecto */
     /* items esquina inferior izquierda */
     display: flex;
     flex-direction: column;
@@ -202,8 +204,8 @@ h2 {
 }
 
 .progress {
-    background-color: rgba(89, 14, 65, 0.25) !important; 
-    border-radius: 50rem !important; 
+    background-color: rgba(89, 14, 65, 0.25) !important;
+    border-radius: 50rem !important;
 }
 
 /* ACTIIVIDAD TABLA */
@@ -220,7 +222,7 @@ h2 {
 }
 
 /* MAIN TAB REVIEWS*/
-.text-review{
+.text-review {
     color: #8A6A94;
 }
 
@@ -230,7 +232,7 @@ h2 {
     margin: 1.5rem 0;
 }
 
-.btn-sort.active{
+.btn-sort.active {
     background-color: rgba(168, 85, 247, 0.3);
     color: #d8b4fe;
     border: 1.5px solid #A855F7;
@@ -245,12 +247,22 @@ h2 {
 }
 
 /* MAIN TAB ACTIVIDAD*/
-.user-name{
+.user-name {
     color: #C084FC;
 }
 
-.activity-text{
+.activity-text {
     color: #8A6A94;
+}
+
+
+.user-actividad .col {
+    padding: 0 !important;
+    margin-bottom: 2px;
+}
+
+.user-actividad img {
+    width: 55px;
 }
 
 /* fondo intercalado */
@@ -275,7 +287,7 @@ h2 {
     object-fit: cover;
 }
 
-.btn-sort{
+.btn-sort {
     background-color: transparent;
     color: #8A6A94;
     border: none;
@@ -303,4 +315,24 @@ h2 {
     align-items: center;
     text-align: center;
     padding: 0;
+}
+
+/* MAIN TAB LIKES */
+.heart {
+    color: #A855F7;
+    /* convertir contenedor en círculo */
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.435); 
+}
+
+.overlay.overlay-right {
+    background: transparent;
+    justify-content: flex-start;
+    align-items: flex-end;
+    padding: 8px;
 }
