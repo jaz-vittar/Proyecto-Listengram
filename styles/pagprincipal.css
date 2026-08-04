@@ -7,6 +7,10 @@ main {
     margin: auto;
 }
 
+section {
+    margin-top: 75px;
+}
+
 .section-header {
     display: flex;
     align-items: center;
@@ -281,3 +285,5 @@ main {
 .card-cancion:hover .btn-favorito {
     opacity: 1;
 }
+
+
