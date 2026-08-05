@@ -289,14 +289,16 @@ section {
 
 /* CAROUSEL GENEROS DESTACADOS */
 
-#carouselExampleFade {
-    background: #1a0520;
-}
-
 .contenedor-generos-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
+    gap: 4px;
+}
+
+.genero-contenedor {
+    background: #21092596;
+    border-radius: 12px;
+    padding: 18px 2px 15px;
 }
 
 .genero-contenedor h3 {
@@ -306,16 +308,16 @@ section {
     display: flex;
     align-items: center;
     gap: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
 }
 
 .bi-circle-fill {
     font-size: 8px;
-    color: #e02484;
+    color: #590e41c4;
 }
 
-.genero-contenedor button {
-    text-align: center;
-}
+
 
 /* IMAGENES DEL CAROUSEL */
 
@@ -328,7 +330,7 @@ section {
 
 .imagenes-carousel-gd img {
     width: 100%;
-    height: 100%;
+    aspect-ratio: 1 / 1;
     filter: none;
     border-radius: 0;
     transition: transform .3s ease, filter .3s ease;
@@ -343,3 +345,60 @@ section {
     transform: scale(1.08);
     filter: brightness(.75);
 }
+
+/* Boton */
+.genero-contenedor button{
+    width: 90%;
+    margin-top: 10px;
+    color: rgb(212, 170, 200);
+    font-size: 12px;
+    font-family: "DM Sans", sans-serif;
+    background: #590e4173;
+    border: none;
+    transition: 0.7s ease;
+}
+
+
+.genero-contenedor button:hover {
+    background: #590e4159;
+    color: rgb(212, 170, 200);
+}
+
+/* Controles del carousel */
+
+#carouselExampleFade{
+    position: relative;
+    padding-top: 25px;
+}
+
+#carouselExampleFade .carousel-indicators{
+    top: 8px;
+    bottom: auto;
+    margin: 0;
+    right: auto;
+}
+
+#carouselExampleFade .carousel-indicators button {
+    width: 16px !important;
+    height: 6px !important;
+    border-radius: 50px !important;
+    transition: all 0.3s ease;
+}
+
+#carouselExampleFade .carousel-indicators .active {
+    width: 32px !important;
+}
+
+#carouselExampleFade .carousel-inner {           /*  ESTO NO DEJABA USAR PADDING en LOS BOTONES DE explorar */
+    overflow: visible;
+}
+
+/* Animacion del carousel */
+
+#carouselExampleFade .carousel-item{
+    transition: transform 0.5s ease-out !important;
+}
+
+
+/* Fin Carousel generos destacado */
+
