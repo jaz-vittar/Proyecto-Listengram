@@ -3,3 +3,18 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+
+ #header{
+    background-color:rgb(10, 1, 16);
+    
+ }
+ #header a{
+    
+    font-family: "DM Sans", sans-serif;
+    font-size: 22px;
+    color: #9a6090;
+}
+
+
+
