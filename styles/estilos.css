@@ -9,3 +9,25 @@ body {
     background-color: rgb(10, 1, 16);
     color: #ffffff;
 }
+
+
+ #header{
+    background-color:rgb(10, 1, 16);
+    
+ }
+ #header a{
+    
+    font-family: "DM Sans", sans-serif;
+    font-size: 22px;
+    color: #9a6090;
+}
+.link{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+.navbar-nav{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
