@@ -1,3 +1,4 @@
+/*Almacenamiento de colores y tipografías, de aquí se toman los colores con color: var()*/
 :root {
     --bg-main: #0A0110;
     --bg-card: #320853;
@@ -8,13 +9,14 @@
     --font-stack: sans-serif, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+/*Limpieza y ajustes globales*/
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body{
+body {
     background-color: #0A0110;
     color: #ffffff;
     font-family: sans-serif, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -36,7 +38,7 @@ a {
 button {
     cursor: pointer;
     font-family: inherit;
-    border:none;
+    border: none;
     background: none;
     color: inherit;
 }
@@ -44,11 +46,12 @@ button {
 .back-link {
     display: inline-block;
     margin: 30px 0 20px 0;
-    color:#d68ba9; font-size: 1.0rem;
+    color: #d68ba9;
+    font-size: 1.0rem;
 }
 
 .artist-card {
-    background-color:#320853;
+    background-color: #320853;
     border-radius: 20px;
     padding: 20px;
     display: flex;
@@ -74,16 +77,190 @@ button {
 }
 
 .tags {
-    display: flex; gap: 10px; 
+    display: flex;
+    gap: 10px;
     margin-bottom: 10px;
 }
 
-.tags span{
+.tags span {
     background-color: #33153c;
-    color:#d946ef;
+    color: #d946ef;
     font-size: 1rem;
     padding: 4px 14px;
     border-radius: 18px;
     font-weight: bold;
 }
 
+.artist-info h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/*Se aplica el comando var() para cambiar de color*/
+.biography {
+    color: var(--text-muted);
+    max-width: 800px;
+    margin-bottom: 20px;
+}
+
+
+.stats-container {
+    display: flex;
+    gap: 45px;
+    margin-bottom: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 16px;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.stat-label {
+    font-size: 1rem;
+    color: var(--text-muted);
+    margin-top: 1px;
+}
+
+.profile-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.rating-stars {
+    color: var(--acent-pink);
+    letter-spacing: 1, 5px;
+}
+
+.follow-btn {
+    background-color: transparent;
+    border: 1px solid var(--acent-pink);
+    padding: 5px 12px;
+    border-radius: 18px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.follow-btn:hover {
+    background-color: var(--acent-pink);
+    color: var(--text-primary)
+}
+
+/*ENCABEZADOS DE CONTENIDO)*/
+.content-section {
+    margin-bottom: 45px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    font-size: 2rem;
+}
+
+.sort-btn {
+    font-size: 1rem;
+    color: var(--text-muted);
+    background-color: var(--bg-card);
+    padding: 10px 14px;
+    border-radius: 20px;
+}
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 20px;
+}
+
+.item-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-thumb {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: var(--bg-card);
+    border-radius: 15px;
+    margin-bottom: 10px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+}
+
+.item-card h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-year {
+    font-size: 1rem;
+    color: var(--text-muted)
+}
+
+.card-meta {
+    font-size: 1rem;
+    color: var(--acent-pink);
+    margin-top: 1.8px;
+}
+
+.concerts-grid {
+    grid-template-columns: repeat(auto-fill, minmax (260px, 1fr));
+}
+
+.concert-card {
+    background-color: var(--bg-card);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.concert-thumb {
+    width: 100%;
+    height: 140px;
+    background-color: var(--bg-item);
+    background-size: cover;
+    background-position: center;
+}
+
+.concert-details {
+    padding: 15px;
+    display: flex; flex-direction: column; gap: 5px;
+}
+
+.concert-location {
+    font-size: 1rem; font-weight: 500;
+
+}
+
+.concert-date {
+    font-size: 0.9rem; color: var(--text-muted);
+
+}
+
+.interest-btn {
+    background-color: var(--bg-item);
+    color: var(--text-primary);
+    font-size: 1rem; padding: 8px; border-radius: 8px;
+    margin-top: 5px; text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.interest-btn:hover {
+    background-color: var(--acent-pink);
+}
