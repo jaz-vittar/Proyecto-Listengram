@@ -515,6 +515,122 @@ section {
 
 /* FIN CARDS PLAYLIST */
 
+/* RECOMENDADO PARA VOS  */
+
+#ptext-recomendadoparavos {
+  color: #9a6090;
+  font-size: 14px;
+  font-family: "DM Sans", sans-serif;
+  margin: -8px 0px 20px;
+}
+
+.container-recomendado {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+}
+
+.container-recomendado::-webkit-scrollbar {
+  display: none;
+}
+
+.card-recomendado {
+  height: 200px;
+  background: #210925;
+  flex: 0 0 218px; /* obliga a mantener un ancho de 224 px sin importar la pantalla */
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid #4b1b4b;
+  box-shadow: 0 0 6px rgba(180, 70, 160, 0.12);
+}
+
+.container-img-recomendado {
+  width: 218px;
+  height: 110px;
+  overflow: hidden;
+}
+
+.container-img-recomendado img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* rellena todo el contenedor sin estirarse ni deformarse */
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+}
+
+/* Efecto Img */
+
+.card-recomendado:hover .container-img-recomendado img {
+  transform: scale(1.08);
+  filter: brightness(0.75);
+}
+
+/* corazon recomendados */
+
+.container-img-recomendado {
+  position: relative;
+}
+
+.container-img-recomendado .btn-favorito {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  color: white !important;
+  border: none;
+  opacity: 0;
+}
+
+.card-recomendado:hover .btn-favorito {
+  opacity: 1;
+}
+/* Descripcion-recomendados */
+
+.card-recomendado a {
+  text-decoration: none;
+}
+
+.descrip-recomendado {
+  padding: 16px; /* equivale a p-3 boostrap */
+}
+
+.descrip-recomendado h3 {
+  color: #f0e6f6;
+  font-size: 14px;
+  font-family: "Outfit", sans-serif;
+  margin: 0px 0px 2px !important;
+}
+
+.descrip-recomendado .artista-recomendado {
+  text-decoration: none;
+  color: #9a6090;
+  font-size: 12px;
+  font-family: "DM Sans", sans-serif;
+  margin: 2px 0px 0px;
+}
+
+.descrip-recomendado .motivo-recomendado {
+  color: rgb(139, 33, 101);
+  font-size: 12px;
+  font-family: "DM Sans", sans-serif;
+  margin: 6px 0 0;
+}
+
+/* RECOMENDADOS EXCEPCIONES CARD */
+
+.recomendado-dualipa {
+  object-position: center 20%;
+}
+
+.recomendado-sabrinaespreso {
+  object-position: center 25%;
+}
+
 /* PROXIMOS CONCIERTOS CARD */
 
 .container-proxconciertos {
