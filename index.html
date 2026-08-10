@@ -26,6 +26,7 @@
     />
     <link rel="stylesheet" href="./styles/estilos.css" />
     <link rel="stylesheet" href="./styles/pagprincipal.css" />
+    <link rel="stylesheet" href="./styles/chat.css">
   </head>
 
   <body>
@@ -66,6 +67,40 @@
             </ul>
           </div>
         </nav>
+      </div>
+      <!-- NO TOCAR - CHAT -->
+      <div class="d-flex justify-content-end">
+        <input type="checkbox" id="abrir-chat" />
+        <label for="abrir-chat" class="btn-chat">
+          <i class="bi bi-chat-dots"></i>
+        </label>
+
+        <aside class="chat">
+          <div class="chat-header">
+            <div>
+              <h3>Concierto Bad Bunny Buenos Aires</h3>
+              <span>En línea</span>
+            </div>
+            <label for="abrir-chat" class="cerrar-chat">
+              <i class="bi bi-x"></i>
+            </label>
+          </div>
+          <div class="chat-mensajes">
+            <div class="mensaje recibido">¡Ya tengo las entradas! 🎉</div>
+
+            <div class="mensaje enviado">Yo también! Vamos en el campo</div>
+
+            <div class="mensaje recibido">
+              ¿Alguien sabe el acceso para el campo?
+            </div>
+          </div>
+          <div class="chat-input">
+            <input type="text" placeholder="Escribe un mensaje..." />
+            <button>
+              <i class="bi bi-send"></i>
+            </button>
+          </div>
+        </aside>
       </div>
     </header>
     <main>
