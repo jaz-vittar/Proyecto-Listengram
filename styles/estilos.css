@@ -95,16 +95,16 @@ body {
     margin-top: 5px;
            
 }
-a{
+.a{
     text-decoration: none;
     color: #9a6090;
     left: 3px;
     margin-top: 0px;
 }
-li{
+.li{
     list-style: none;
 }
-p{
+.parrafo{
     width: 40%;
     margin-top: 30px;
 }
