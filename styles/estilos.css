@@ -69,4 +69,43 @@ body {
     
 }
 
+.containerfooter{
+    border: 3px solid #9a6090;
+    border-radius: 2px solid  ;
+    display: flex;
+    flex-direction: row;
+    margin-top: 5px ;
+    
+
+}
+
+
+.containerlistas{
+    display: flex;
+    flex-direction: row;
+    margin: 15px;
+    margin-left: 15px;
+}
+.h7{
+    display: flex;
+    justify-content: center;
+}
+.icon{
+    
+    margin-top: 5px;
+           
+}
+a{
+    text-decoration: none;
+    color: #9a6090;
+    left: 3px;
+    margin-top: 0px;
+}
+li{
+    list-style: none;
+}
+p{
+    width: 40%;
+    margin-top: 30px;
+}
 
