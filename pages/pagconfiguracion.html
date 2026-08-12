@@ -19,6 +19,16 @@
     <header></header>
     <main class="container py-5">
         <div class="row g-4">
+            <div class="col-12 config-header">
+                <h1>
+                    <i class="bi bi-gear btn-violeta"></i>
+                    Configuración
+                </h1>
+                <a href="./perfilusuario.html" class="text-decoration-none volver">
+                    <i class="bi bi-chevron-left"></i>
+                    Volver al perfil
+                </a>
+            </div>
             <!-- SIDEBAR (Columna Izquierda) -->
             <aside class="col-lg-3">
                 <div class="card-custom p-4">
@@ -26,14 +36,15 @@
                         <img src="../assets/img/usuario.png" class="rounded-circle foto" width="100" height="100"
                             alt="Foto perfil">
                     </div>
-                    <h1>jazy_ts.28</h1>
+                    <h1 class="text-center fw-semibold">jazy_ts.28</h1>
                     <hr class="opacity-15 mb-3">
                     <nav class="nav flex-column text-start gap-2 menu-lateral">
-                        <a class="nav-link active" href="#">Cuenta</a>
-                        <a class="nav-link" href="#">Perfil</a>
-                        <a class="nav-link" href="#">Conexiones</a>
-                        <a class="nav-link" href="#">Privacidad</a>
-                        <a class="nav-link" href="#">Preferencias</a>
+                        <a class="nav-link active" href="#cuenta">Cuenta</a>
+                        <a class="nav-link" href="#perfil">Perfil</a>
+                        <a class="nav-link" href="#vinculos">Conexiones</a>
+                        <a class="nav-link" href="#privacidad">Privacidad</a>
+                        <a class="nav-link" href="#preferencias">Preferencias</a>
+                        <a class="nav-link" href="#soporte">Soporte</a>
                     </nav>
                 </div>
             </aside>
@@ -41,7 +52,7 @@
             <section class="col-lg-9">
                 <div class="mb-4">
                     <h2>Información de cuenta</h2>
-                    <div class="card-custom p-3 d-flex flex-column gap-3">
+                    <div class="card-custom p-3 d-flex flex-column gap-3" id="cuenta">
                         <div class="form-floating">
                             <input class="form-control" type="text" value="jazy_ts.28" disabled id="floatingUser">
                             <label for="floatingUser">Usuario</label>
@@ -57,14 +68,15 @@
                         <div class="form-floating position-relative">
                             <input class="form-control" type="text" value="8 de mayo, 2006" disabled id="floatingDate">
                             <label for="floatingDate">Fecha de nacimiento</label>
-                            <span class="badge position-absolute top-50 end-0 translate-middle-y me-3">No
-                                modificable</span>
+                            <span class="badge position-absolute top-50 end-0 translate-middle-y me-3">
+                                <i class="bi bi-lock"></i>
+                                No modificable</span>
                         </div>
                     </div>
                 </div>
                 <div class="mb-4">
                     <h2>Perfil público</h2>
-                    <div class="card-custom p-3 d-flex flex-column gap-3">
+                    <div class="card-custom p-3 d-flex flex-column gap-3" id="perfil">
                         <div class="form-floating">
                             <select class="form-select" id="floatingSelect">
                                 <option selected>Argentina</option>
@@ -81,15 +93,15 @@
                             <label for="floatingSelect">País</label>
                         </div>
                         <div class="form-floating">
-                            <textarea class="form-control" id="floatingTextarea"
-                                style="height: 90px">Amante de la música. Explorando géneros desde el pop hasta el metal 🎵</textarea>
+                            <textarea class="form-control"
+                                id="floatingTextarea">Amante de la música. Explorando géneros desde el pop hasta el metal 🎵</textarea>
                             <label for="floatingTextarea">Descripción</label>
                         </div>
                     </div>
                 </div>
                 <div class="mb-4">
                     <h2>Cuentas vinculadas</h2>
-                    <div class="d-flex flex-column gap-2">
+                    <div class="d-flex flex-column gap-2" id="vinculos">
                         <div class="card-custom p-3 d-flex align-items-center justify-content-between">
                             <div class="d-flex align-items-center gap-3">
                                 <div class="icono-box bg-spotify">
@@ -134,14 +146,15 @@
                 <div class="mb-4">
                     <h2>Privacidad y seguridad</h2>
                     <a href="#"
-                        class="card-custom p-3 d-flex align-items-center justify-content-between  text-decoration-none text-white">
+                        class="card-custom p-3 d-flex align-items-center justify-content-between  text-decoration-none text-white privacidad"
+                        id="privacidad">
                         <div class="d-flex align-items-center gap-3">
                             <div class="icono-box bg-shield">
-                                <i class="bi bi-shield-check"></i>
+                                <i class="bi bi-shield"></i>
                             </div>
                             <div>
                                 <h3 class="h6 mb-0 fw-bold">Ajustes de privacidad</h3>
-                                <p class="text-secondary mb-0 small opacity-75">Cuenta, visibilidad, bloqueados y
+                                <p class="text-secondary mb-0 small">Cuenta, visibilidad, bloqueados y
                                     suscripción</p>
                             </div>
                         </div>
@@ -150,7 +163,7 @@
                 </div>
                 <div class="mb-4">
                     <h2>Preferencias</h2>
-                    <div class="card-custom p-3 d-flex flex-column gap-3">
+                    <div class="card-custom p-3 d-flex flex-column gap-3" id="preferencias">
                         <div class="form-floating">
                             <select class="form-select" id="floatingSelect">
                                 <option selected>Español</option>
@@ -166,15 +179,16 @@
                 </div>
                 <div class="mb-4">
                     <h2>Soporte</h2>
-                    <a href="#"
-                        class="card-custom p-3 d-flex align-items-center justify-content-between  text-decoration-none text-white">
+                    <a href="./contacto.html"
+                        class="card-custom p-3 d-flex align-items-center justify-content-between  text-decoration-none text-white privacidad"
+                        id="soporte">
                         <div class="d-flex align-items-center gap-3">
                             <div class="icono-box bg-envelope">
                                 <i class="bi bi-envelope"></i>
                             </div>
                             <div>
                                 <h3 class="h6 mb-0 fw-bold">Contactar soporte</h3>
-                                <p class="text-secondary mb-0 small opacity-75">¿Tenés algún problema? Escribinos.</p>
+                                <p class="text-secondary mb-0 small">¿Tenés algún problema? Escribinos.</p>
                             </div>
                         </div>
                         <i class="bi bi-chevron-right text-secondary"></i>
