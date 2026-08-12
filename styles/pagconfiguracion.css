@@ -2,11 +2,55 @@ body {
     font-family: "Outfit", sans-serif;
 }
 
+/* "HEADER" */
+.config-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.config-header h1 {
+    font-size: 20px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+
+.btn-violeta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border: 1px solid rgb(168, 85, 247, 0.30);
+    background-color: rgb(168, 85, 247, 0.15);
+    border-radius: 8px;
+    color: #C084FC;
+}
+
+.volver {
+    color: #8A6A94;
+    font-size: 14px;
+    font-weight: 400;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
 /* SIDEBAR */
 .card-custom {
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 16px;
     background-color: rgba(255, 255, 255, 0.03);
+}
+
+.center-img {
+    display: flex;
+    justify-content: center;
 }
 
 .foto {
@@ -44,21 +88,22 @@ h2 {
 }
 
 .badge {
-    background-color: #590E41;
+    background-color: rgb(89, 14, 65, 0.40) !important;
     color: #590E41;
     font-size: 12px;
 }
 
 .form-floating label {
     text-transform: uppercase;
-    font-size: 12px;
+    font-size: 16px;
     font-weight: 600;
-    color: #8A6A94;
+    color: #8A6A94 !important;
 }
 
-.form-floating {
-    background-color: #590E41 !important;
-    border: 1px solid #A855F7;
+.form-control,
+.form-select {
+    background-color: rgb(89, 14, 65, 0.15) !important;
+    border: 1px solid rgb(168, 85, 247, 0.10) !important;
     border-radius: 12px;
     color: #F0E6F6;
     font-size: 14px;
@@ -67,11 +112,24 @@ h2 {
 
 /* campos desabilitados */
 .form-control:disabled {
-    background-color: #1E0516;
-    border: 1px solid #590E41 !important;
-    border-radius: 12px;
-    color: #8A6A94;
+    background-color: rgb(30, 5, 22, 0.50) !important;
+    border: 1px solid rgb(89, 14, 65, 0.30) !important;
     cursor: not-allowed;
+}
+
+#floatingDate {
+    color: #8A6A94;
+}
+
+/* FORM SELECT */
+.form-select option {
+    background-color: #2d0a22;
+    color: #F0E6F6;
+}
+
+/* DESCRIPCIÓN */
+textarea.form-control {
+    resize: none !important;
 }
 
 /* CUENTAS CONECTADAS */
@@ -87,18 +145,18 @@ h2 {
 }
 
 .bg-spotify {
-    background-color: #1ed760;
+    background-image: linear-gradient(135deg, #1DB954, #158a3e);
 }
 
 .bg-youtube {
-    background-color: #ff0000;
+    background-image: linear-gradient(135deg, #FF0000, #cc0000);
 }
 
 .bg-applemusic {
-    background-color: #fc3c44;
+    background-image: linear-gradient(135deg, #fc3c44, #b71c48);
 }
 
-.circulos{
+.circulos {
     font-size: 7px;
 }
 
@@ -111,39 +169,51 @@ h2 {
 }
 
 .estado-cuenta.conectado {
-    color: #4ade80;/
+    color: #22C55E;
 }
 
 .estado-cuenta.desconectado {
-    color: rgba(255, 255, 255, 0.4);
+    color: #8A6A94;
 }
 
-.btn-outline-morado {
-    border: 1px solid rgba(192, 132, 252, 0.4);
-    color: #c084fc;
-    background: transparent;
-    font-size: 13px;
+/* btn desconectar/conectar */
+.btn-outline-danger {
+    color: #F87171;
+    background-color: rgb(248, 113, 113, 0.10);
+    border: 1px solid rgb(248, 113, 113, 0.30);
+    font-size: 12px;
     font-weight: 600;
 }
 
-.btn-outline-morado:hover {
-    background-color: rgba(192, 132, 252, 0.15);
-    color: #ffffff;
-    border-color: #c084fc;
+.btn-outline-morado {
+    color: #C084FC;
+    background-color: rgb(168, 85, 247, 0.15);
+    border: 1px solid rgb(168, 85, 247, 0.30);
+    font-size: 12px;
+    font-weight: 600;
 }
 
 /* PRIVACIDAD */
 .bg-shield {
-    background-color: #22C55E;
+    background-color: rgb(34, 197, 94, 0.15);
     color: #22C55E;
-    border: 1px solid #22C55E;
+    border: 1px solid rgb(34, 197, 94, 0.30);
+}
+
+.text-secondary {
+    color: #8A6A94 !important;
+}
+
+.privacidad:hover {
+    background-color: rgba(89, 14, 65, 0.15);
+    border: 1px solid rgba(168, 85, 247, 0.1);
 }
 
 /* SOPORTE */
 .bg-envelope {
-    background-color: #A855F7;
+    background-color: rgb(168, 85, 247, 0.15);
     color: #C084FC;
-    border: 1px solid #A855F7;
+    border: 1px solid rgb(168, 85, 247, 0.30);
 }
 
 /* BOTÓN GUARDAR CAMBIOS */
