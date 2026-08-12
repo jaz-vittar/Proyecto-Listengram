@@ -48,9 +48,15 @@ body {
     background-color: rgba(255, 255, 255, 0.03);
 }
 
+/* foto perfil */
 .center-img {
     display: flex;
     justify-content: center;
+}
+
+.contenedor-foto {
+    position: relative;
+    cursor: pointer;
 }
 
 .foto {
@@ -58,10 +64,52 @@ body {
     border: 3px solid rgba(168, 85, 247, 0.60);
 }
 
+.overlay-foto {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+}
+
+.texto-cambiar {
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 2px;
+    text-align: center;
+    line-height: 1;
+}
+
+.contenedor-foto:hover .overlay-foto {
+    opacity: 1;
+}
+
+/* nombre perfil */
 h1 {
     font-size: 16px;
 }
 
+.contenedor-hover-inline {
+    cursor: pointer;
+}
+
+.contenedor-hover-inline .icono-hover {
+    opacity: 0;
+    font-size: 14px;
+}
+
+.contenedor-hover-inline:hover .icono-hover {
+    opacity: 1;
+}
+
+/* links */
 .nav-link {
     color: #8A6A94;
     padding: 4px 0;
@@ -87,6 +135,21 @@ h2 {
     font-weight: bold;
 }
 
+.linea {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 1rem;
+}
+
+.linea hr {
+    flex: 1;
+    margin: 0;
+    border: none;
+    border-top: 1px solid rgb(168, 85, 247, 0.15);
+    opacity: 1;
+}
+
 .badge {
     background-color: rgb(89, 14, 65, 0.40) !important;
     color: #590E41;
@@ -98,6 +161,12 @@ h2 {
     font-size: 16px;
     font-weight: 600;
     color: #8A6A94 !important;
+}
+
+/* Quita el parche de fondo blanco de los labels de Bootstrap */
+.form-floating label,
+.form-floating > .form-control ~ label::after {
+    background-color: transparent !important;
 }
 
 .form-control,
@@ -125,6 +194,10 @@ h2 {
 .form-select option {
     background-color: #2d0a22;
     color: #F0E6F6;
+}
+
+.form-select{
+    cursor: pointer;
 }
 
 /* DESCRIPCIÓN */
@@ -193,6 +266,21 @@ textarea.form-control {
     font-weight: 600;
 }
 
+.btn-outline-danger:hover {
+    background-color: rgb(248, 113, 113, 0.10);
+    border: 1px solid rgb(248, 113, 113, 0.30);
+}
+
+.btn-outline-morado:hover {
+    background-color: rgb(168, 85, 247, 0.15);
+    border: 1px solid rgb(168, 85, 247, 0.30);
+}
+
+.cuentas:hover {
+    background-color: rgba(89,14,65,0.15);
+    border: 1px solid rgba(168,85,247,0.1);
+}
+
 /* PRIVACIDAD */
 .bg-shield {
     background-color: rgb(34, 197, 94, 0.15);
@@ -205,8 +293,8 @@ textarea.form-control {
 }
 
 .privacidad:hover {
-    background-color: rgba(89, 14, 65, 0.15);
-    border: 1px solid rgba(168, 85, 247, 0.1);
+    background-color: rgba(168,85,247,0.15);
+    border: 1px solid rgba(168, 85, 247, 0.3);
 }
 
 /* SOPORTE */
@@ -230,4 +318,40 @@ textarea.form-control {
 
     box-shadow: 0 4px 28px rgba(168, 85, 247, 0.5),
         0 4px 20px rgba(168, 85, 247, 0.3);
+}
+
+/* HOVER EDITAR */
+.icono-editar {
+    background-image: linear-gradient(135deg, #c084fc, #a855f7);
+    box-shadow: 0 2px 8px rgba(168,85,247,0.4);
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icono-editar.fs-4 {
+    width: 35px;
+    height: 35px;
+}
+
+/* correo, contraseña, descripción */
+.contenedor-hover-field {
+    position: relative;
+}
+
+.contenedor-hover-field .icono-derecha {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0;
+    pointer-events: none; /* permite escribir/hacer click en el campo sin interferir */
+    font-size: 16px;
+    z-index: 5;
+}
+
+.contenedor-hover-field:hover .icono-derecha {
+    opacity: 1;
 }
