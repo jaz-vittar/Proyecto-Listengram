@@ -11,16 +11,18 @@ body {
 }
 
 
- #header{
+#header{
     background-color:rgb(10, 1, 16);
     border: 2px solid #9a6090;
     
- }
- #header a{
+}
+#header a{
     font-family: "DM Sans", sans-serif;
     font-size: 22px;
     color: #9a6090;
 }
+
+
 .link{
     display: flex;
     justify-content: center;
@@ -30,6 +32,7 @@ body {
     display: flex;
     flex-direction: row;
     gap: 30px;
+    
     
 }
 .containeravatar{
@@ -90,22 +93,37 @@ body {
     display: flex;
     justify-content: center;
 }
+.redes{
+    display: flex;
+    margin-left: 20px;
+    width: 40 px;
+    height: 40px;
+
+}
 .icon{
     
     margin-top: 5px;
+    margin-left: 20px;
+    width: 50px;
            
 }
 .a{
     text-decoration: none;
     color: #9a6090;
     left: 3px;
-    margin-top: 0px;
+    
+    width: 50px;
 }
+
 .li{
     list-style: none;
 }
 .parrafo{
     width: 40%;
     margin-top: 30px;
+}
+.logo{
+    width: 60px;
+    height: 60px;
 }
 
