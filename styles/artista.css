@@ -3,12 +3,12 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
 }
 
 body {
     background-color: #0A0110;
     color: #ffffff;
-    font-family: sans-serif, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.5;
     padding-bottom: 60px;
 }
