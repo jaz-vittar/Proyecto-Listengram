@@ -490,3 +490,21 @@ CSS CHAT NO TOCAR */
   width: 100%;
 }
  */
+@media(max-width:700px){
+  header{
+    flex-direction: column;
+  }
+  ul{
+    flex-direction: column;
+  }
+  .usuario-contenedor{
+    flex-direction: column;
+  }
+  .search-box{
+    margin-top: 12px;
+  }
+  .logo-contenedor{
+    margin-bottom: 12px;
+  }
+  
+}
