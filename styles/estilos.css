@@ -441,5 +441,8 @@ CSS CHAT NO TOCAR */
   .logo-contenedor{
     margin-bottom: 12px;
   }
+  .header-mensajes, .chat {
+    display: none;
+  }
   
 }
