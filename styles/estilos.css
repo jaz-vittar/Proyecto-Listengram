@@ -425,76 +425,11 @@ CSS CHAT NO TOCAR */
   cursor: pointer;
 }
 
-/* 
-  HEADER IVAN
-#header {
-  background-color: rgba(10, 1, 16, 0.507);
-  border-bottom: 0.5px solid rgba(144, 60, 120, 0.185);
-  backdrop-filter: blur(20px);
-}
-#header a {
-  font-family: "Outfit", sans-serif;
-  font-size: 22px;
-  color: #9a6090;
-}
-
-.navbar {
-  display: flex;
-  align-items: center;
-}
-
-.navbar .container-fluid {
-  width: auto;
-}
-
-.link {
-  display: flex;
-  justify-content: center;
-  flex: 1;
-}
-.navbar-nav {
-  display: flex;
-  flex-direction: row;
-  gap: 30px;
-}
-.containeravatar {
-  display: flex;
-  justify-content: flex-end;
-  padding-right: 20px;
-  gap: 30px;
-}
-.avatar {
-  width: 50px;
-  height: 50px;
-  border: 3px solid #9a6090;
-  border-radius: 50%;
-  object-fit: cover;
-  object-position: center;
-}
-.containermail {
-  width: 90px;
-  height: 90px;
-  object-fit: cover;
-}
-.mail {
-  width: 30px;
-  height: 30px;
-  margin-left: 15px;
-}
-.search {
-  margin-left: 15px;
-}
-.containergeneral {
-  display: flex;
-  align-items: flex-start;
-  width: 100%;
-}
- */
 @media(max-width:700px){
   header{
     flex-direction: column;
   }
-  ul{
+  header ul{
     flex-direction: column;
   }
   .usuario-contenedor{

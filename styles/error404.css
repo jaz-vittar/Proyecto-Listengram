@@ -1,14 +1,6 @@
-body {
-    font-family: "Outfit", sans-serif;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0;
-    padding: 20px;
-}
-
 .container-404 {
     width: 100%;
+    margin: auto;
     max-width: 950px;
     display: flex;
     flex-direction: column;
@@ -65,7 +57,7 @@ h3 {
     margin-bottom: 12px;
 }
 
-span {
+.txt-sub span {
     font-size: 18px;
     font-weight: 400;
     color: #A855F7;
