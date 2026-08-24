@@ -1,25 +1,14 @@
-/*Almacenamiento de colores y tipografías, de aquí se toman los colores con color: var()*/
-:root {
-    --bg-main: #0A0110;
-    --bg-card: #320853;
-    --bg-item: #33153c;
-    --text-primary: #ffffff;
-    --text-muted: #d68ba9;
-    --acent-pink: #d946ef;
-    --font-stack: sans-serif, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
-
 /*Limpieza y ajustes globales*/
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
 }
 
 body {
     background-color: #0A0110;
     color: #ffffff;
-    font-family: sans-serif, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.5;
     padding-bottom: 60px;
 }
@@ -50,19 +39,18 @@ button {
     font-size: 1.0rem;
 }
 
+/*Información del artista*/
 .artist-card {
-    background-color: #320853;
-    border-radius: 20px;
-    padding: 20px;
-    display: flex;
-    gap: 40px;
-    margin-bottom: 35px;
-
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 35px;
+    margin-bottom: 45px;
 }
 
-.artist-main {
-    width: 175px;
-    height: 175px;
+/*Imagen principal del artista*/
+.artist-main-img {
+    width: 270px;
+    height: 335px;
     background-color: #000;
     border-radius: 18px;
     flex-shrink: 0;
@@ -70,10 +58,16 @@ button {
     background-position: center;
 }
 
+/*Información del artista*/
 .artist-info {
+    background-color: rgb(21, 3, 24);
+    border: 1px solid rgba(208, 75, 145, 0.35);
+    border-radius: 20px;
+    padding: 35px;
     display: flex;
     flex-direction: column;
     justify-content: center;
+    min-height: 335px;
 }
 
 .tags {
@@ -83,26 +77,25 @@ button {
 }
 
 .tags span {
-    background-color: #33153c;
-    color: #d946ef;
-    font-size: 1rem;
-    padding: 4px 14px;
+    background-color: rgba(89, 14, 65, 0.3);
+    color: rgb(212, 170, 200);
+    font-size: 0.8rem;
+    padding: 4px 10px;
     border-radius: 18px;
     font-weight: bold;
 }
 
 .artist-info h1 {
+    color: #f0e6f6;
     font-size: 2.5rem;
     margin-bottom: 10px;
 }
 
-/*Se aplica el comando var() para cambiar de color*/
 .biography {
-    color: var(--text-muted);
+    color: #9a6090;
     max-width: 800px;
     margin-bottom: 20px;
 }
-
 
 .stats-container {
     display: flex;
@@ -119,12 +112,13 @@ button {
 
 .stat-value {
     font-size: 1.5rem;
+    color: #f0e6f6;
     font-weight: bold;
 }
 
 .stat-label {
     font-size: 1rem;
-    color: var(--text-muted);
+    color: #f0e6f6;
     margin-top: 1px;
 }
 
@@ -132,28 +126,33 @@ button {
     display: flex;
     align-items: center;
     gap: 12px;
+    grid-column: 1;
+    justify-content: center;
+    margin-top: -20px;
 }
 
 .rating-stars {
-    color: var(--acent-pink);
-    letter-spacing: 1, 5px;
+    color: #d04b91;
+    letter-spacing: 1.5px;
+    font-size: 1.5rem;
 }
 
 .follow-btn {
     background-color: transparent;
-    border: 1px solid var(--acent-pink);
-    padding: 5px 12px;
+    border: 1px solid #d04b91;
+    color: #d04b91;
+    padding: 8px 14px;
     border-radius: 18px;
     font-size: 0.8rem;
     font-weight: bold;
 }
 
 .follow-btn:hover {
-    background-color: var(--acent-pink);
-    color: var(--text-primary)
+    background-color: #d04b91;
+    color: #f0e6f6;
 }
 
-/*ENCABEZADOS DE CONTENIDO)*/
+/*Encabezados de contenido*/
 .content-section {
     margin-bottom: 45px;
 }
@@ -171,12 +170,14 @@ button {
 
 .sort-btn {
     font-size: 1rem;
-    color: var(--text-muted);
-    background-color: var(--bg-card);
+    color: #9a6090;
+    background-color: rgb(21, 3, 24);
     padding: 10px 14px;
     border-radius: 20px;
+    border: 1px solid rgba(208, 75, 145, 0.35);
 }
 
+/*Cuadrícula de canciones y álbumes*/
 .grid-layout {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
@@ -191,7 +192,7 @@ button {
 .card-thumb {
     width: 100%;
     aspect-ratio: 1 / 1;
-    background-color: var(--bg-card);
+    background-color: rgb(21, 3, 24);
     border-radius: 15px;
     margin-bottom: 10px;
     overflow: hidden;
@@ -200,6 +201,7 @@ button {
 }
 
 .item-card h3 {
+    color: #f0e6f6;
     font-size: 1rem;
     font-weight: 600;
     white-space: nowrap;
@@ -209,21 +211,23 @@ button {
 
 .card-year {
     font-size: 1rem;
-    color: var(--text-muted)
+    color: #9a6090;
 }
 
 .card-meta {
     font-size: 1rem;
-    color: var(--acent-pink);
+    color: #d04b91;
     margin-top: 1.8px;
 }
 
+/*Conciertos*/
 .concerts-grid {
-    grid-template-columns: repeat(auto-fill, minmax (260px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
 }
 
 .concert-card {
-    background-color: var(--bg-card);
+    background-color: rgb(21, 3, 24);
+    border: 1px solid rgba(208, 75, 145, 0.35);
     border-radius: 14px;
     overflow: hidden;
     display: flex;
@@ -231,36 +235,42 @@ button {
 }
 
 .concert-thumb {
-    width: 100%;
+    width: 120%;
     height: 140px;
-    background-color: var(--bg-item);
+    background-color: #35082f;
     background-size: cover;
     background-position: center;
 }
 
 .concert-details {
     padding: 15px;
-    display: flex; flex-direction: column; gap: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
 }
 
 .concert-location {
-    font-size: 1rem; font-weight: 500;
-
+    font-size: 1rem;
+    font-weight: 500;
+    color: #9a6090;
 }
 
 .concert-date {
-    font-size: 0.9rem; color: var(--text-muted);
-
+    font-size: 0.9rem;
+    color: #9a6090;
 }
 
 .interest-btn {
-    background-color: var(--bg-item);
-    color: var(--text-primary);
-    font-size: 1rem; padding: 8px; border-radius: 8px;
-    margin-top: 5px; text-align: center;
+    background-color: #35082f;
+    color: #f0e6f6;
+    font-size: 1rem;
+    padding: 8px;
+    border-radius: 8px;
+    margin-top: 5px;
+    text-align: center;
     border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .interest-btn:hover {
-    background-color: var(--acent-pink);
+    background-color: #d04b91;
 }
