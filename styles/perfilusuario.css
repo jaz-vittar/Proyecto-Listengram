@@ -8,7 +8,7 @@ body {
     border: 3px solid rgba(168, 85, 247, 0.60);
 }
 
-h1 {
+.nom-usuario {
     font-size: 20px;
     margin-right: 20px;
 }
@@ -87,7 +87,7 @@ h1 {
     color: #C084FC;
 }
 
-h2 {
+.subtitulo {
     text-transform: uppercase;
     color: #C084FC;
     font-size: 14px;
@@ -159,9 +159,8 @@ h2 {
 }
 
 /* ACTIVIDAD RECIENTE */
-.stars {
-    font-size: 14px;
-    line-height: 1;
+.bi-star-fill {
+    font-size: 10px;
     letter-spacing: 1px;
 }
 
@@ -178,9 +177,6 @@ h2 {
     color: #8A6A94;
 }
 
-.estrellas {
-    color: #22C55E;
-}
 
 .datos {
     color: #590E41;
@@ -320,6 +316,7 @@ h2 {
 /* MAIN TAB LIKES */
 .heart {
     color: #A855F7;
+    font-size: 14px;
     /* convertir contenedor en círculo */
     width: 30px;
     height: 30px;
