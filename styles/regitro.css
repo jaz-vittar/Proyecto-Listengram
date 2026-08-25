@@ -225,12 +225,49 @@ input{
 
 }
 
+header{
+    height: 70px;
+}
+
 header input{
     height: 0;
 }
+.logo-5{
+    display: flex;
+    width: 60px;
+    height: 45px;
+    margin-top: 50px;
 
+}
 
+.avatar-header{
+    width: 40px;
+    height: 40px;
+    margin-top: 40px;
+}
 
+form label{
+     font-family: "Outfit", sans-serif;
+    margin-bottom: 10px;
+    color: rgb(196,168 ,212);
+}
+
+.enlaces a{
+    text-decoration: none;
+    color:  oklch(62.7% 0.265 303.9);
+    margin-top: 30px;
+    font-size: 17px;
+
+}
+
+.enlaces-a{
+    display: flex;
+    gap: 30px;
+}
+
+.enlaces a:hover{
+    color: #fff;
+}
 
 
     
