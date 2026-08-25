@@ -107,9 +107,9 @@ form label{
 }
 form input{
     padding:10px;
-    margin-bottom: 10px;
+     margin-bottom: 10px;
     border-radius: 30px;
-    
+     
 }
 
 .button-1{
@@ -147,6 +147,12 @@ form input{
     border: 1px solid rgba(251, 146, 60, 0.5);
 }
 
+.button-4 a{
+    text-decoration: none;
+    color: oklch(62.7% 0.265 303.9);
+    
+}
+
 form button:hover{
     color: oklch(62.7% 0.265 303.9);
     background-color: rgb(141, 40, 40);
@@ -169,8 +175,16 @@ form button:hover{
 .enlaces a{
     text-decoration: none;
     color:  oklch(62.7% 0.265 303.9);
-
+    font-size: 17px;
 }
 .enlaces a:hover{
     color: #fff;
+}
+
+input{
+    width: 400px;
+}
+
+button{
+    width: 400px;
 }
