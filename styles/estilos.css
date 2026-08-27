@@ -154,6 +154,7 @@ header {
   flex-direction: row;
   margin-top: 5px;
   font-family: "Outfit", sans-serif;
+  padding: 40px 40px;
 }
 
 .containerlistas {
@@ -198,6 +199,28 @@ footer .li {
   border-top: 0.5px solid rgba(144, 60, 120, 0.185);
   font-family: "Outfit", sans-serif;
 }
+
+footer{
+  margin-top: 50px;
+  font-family: "Outfit", sans-serif;
+  color: #9a6090;
+}
+
+footer h4{
+  color: #8B2165;
+}
+
+footer span{
+
+ color: #ffffff;
+ font-family: "Outfit", sans-serif;
+ 
+}
+
+
+
+
+
 
 /* 
 CSS CHAT NO TOCAR */
@@ -445,4 +468,12 @@ CSS CHAT NO TOCAR */
     display: none;
   }
   
+}
+
+footer a:hover{
+  color: #ffffff;
+}
+
+footer .icon{
+  color: #9a6090;
 }
