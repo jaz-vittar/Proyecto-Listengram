@@ -33,7 +33,7 @@
     <link rel="stylesheet" href="../styles/explorar.css" />
   </head>
   <body>
-    <header>
+<!--     <header>
       <div class="logo-contenedor">
         <a href="../index.html">
           <img
@@ -186,12 +186,14 @@
           <ul class="dropdown-menu dropdown-menu-dark">
             <li>
               <a class="dropdown-item" href="../pages/perfilusuario.html"
-                ><i class="bi bi-person" style="color: rgb(192, 80, 144)"></i>Perfil</a
+                ><i class="bi bi-person" style="color: rgb(192, 80, 144)"></i
+                >Perfil</a
               >
             </li>
             <li>
               <a class="dropdown-item" href="../pages/pagconfiguracion.html"
-                ><i class="bi bi-gear" style="color: rgb(192, 80, 144)"></i>Configuracion</a
+                ><i class="bi bi-gear" style="color: rgb(192, 80, 144)"></i
+                >Configuracion</a
               >
             </li>
             <li><hr class="dropdown-divider" /></li>
@@ -207,9 +209,48 @@
           </ul>
         </div>
       </div>
-    </header>
-    <main></main>
-    <footer>
+    </header> -->
+    <main>
+      <div id="searcher-container">
+        <section id="searcher">
+          <i class="bi bi-search"></i>
+          <input
+            type="search"
+            placeholder="Buscar canciones, artistas o álbumes..."
+          />
+        </section>
+
+        <section id="filters-buttons">
+          <select name="genre-filter" class="button-filter">
+            <option value="">Género</option>
+            <option value="pop">Pop</option>
+            <option value="rock">Rock</option>
+            <option value="r&b">R&B</option>
+            <option value="hip-hop">Hip-Hop</option>
+            <option value="indie">Indie</option>
+            <option value="metal">Metal</option>
+            <option value="electronica">Electrónica</option>
+            <option value="reggaeton">Reggaetón</option>
+            <option value="jazz">Jazz</option>
+          </select>
+
+          <select name="type-filter" class="button-filter">
+            <option value="">Tipo</option>
+            <option value="canciones">Canciones</option>
+            <option value="pop">Álbumes</option>
+          </select>
+
+            <select name="order-filter" id="" class="button-filter">
+            <option value="">Ordenar</option>
+            <option value="rating">Rating</option>
+            <option value="popularidad">Popularidad</option>
+            <option value="a-z">A-Z</option>
+            <option value="z-a">Z-A</option>
+          </select>
+        </section>
+      </div>
+    </main>
+<!--     <footer>
       <div id="footer">
         <div class="containerfooter">
           <div class="container-fluid">
@@ -278,7 +319,7 @@
       <p class="text-center" id="derecho-reservado">
         © 2025 Listengram. Todos los derechos reservados.
       </p>
-    </footer>
+    </footer> -->
   </body>
   <script
     src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
