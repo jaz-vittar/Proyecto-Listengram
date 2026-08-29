@@ -1,0 +1,58 @@
+:root {
+    --buscador: rgba(21, 3, 24, 0.9);
+    --buscador-borde: rgba(144, 60, 120, 0.3);
+    --lupa: rgb(154, 96, 144);
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    font-family: "Outfit", sans-serif;
+}
+
+/* BUSCADOR */
+#searcher-container {
+    width: min(70%, 100%);
+    margin: auto;
+    display: grid;
+    grid-template-rows: auto auto;
+    gap: 20px;
+}
+
+#searcher {
+    display: flex;
+    align-items: center;
+    background-color: var(--buscador);
+    border: 1px solid var(--buscador-borde);
+    border-radius: 12px;
+    box-sizing: border-box;
+    padding-left: min(1em, 12px);
+    padding-top: min(1em, 12px);
+    padding-bottom: min(1em, 12px);
+    gap: 10px;
+}
+
+#searcher .bi-search {
+    font-size: 24px;
+    color: var(--lupa);
+    padding-left: 12px;
+}
+
+#searcher input {
+    flex-grow: 1;  /* para que ocupe el espacio restante */
+    width: 100%;
+    font-size: 20px;
+    font-family: "DM Sans", sans-serif;
+    padding: 12px 0px 12px 8px;
+    border: none;
+    outline: none; /* quita el borde al hacer click para escribir */
+    background: transparent;
+    color: white;
+}
+
+#searcher input::placeholder {
+    color: var(--lupa);
+}
+
