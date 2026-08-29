@@ -8,8 +8,15 @@
 body {
   background-color: rgb(10, 1, 16);
   color: #ffffff;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  font-family: "Outfit", sans-serif;
   overflow-x: hidden;
 }
+
+/* HEADER */
 
 header {
   position: sticky;
@@ -146,58 +153,29 @@ header {
   border-top: 0.5px solid rgba(144, 60, 120, 0.185);
 }
 
-/* FOOTER */
-
-.containerfooter {
-  border-top: 0.5px solid rgba(144, 60, 120, 0.185);
-  display: flex;
-  flex-direction: row;
-  margin-top: 5px;
-  font-family: "Outfit", sans-serif;
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+  }
+  header ul {
+    flex-direction: column;
+  }
+  .usuario-contenedor {
+    flex-direction: column;
+  }
+  .search-box {
+    margin-top: 12px;
+  }
+  .logo-contenedor {
+    margin-bottom: 12px;
+  }
+  .header-mensajes,
+  .chat {
+    display: none;
+  }
 }
 
-.containerlistas {
-  display: flex;
-  flex-direction: row;
-  margin: 15px;
-  margin-left: 15px;
-}
-
-.redes {
-  display: flex;
-  margin-left: 20px;
-  width: 40px;
-  height: 40px;
-}
-.icon {
-  margin-top: 5px;
-  margin-left: 20px;
-  width: 50px;
-}
-footer .a {
-  text-decoration: none;
-  color: #9a6090;
-  left: 3px;
-  width: 50px;
-}
-
-footer .li {
-  list-style: none;
-}
-.parrafo {
-  width: 40%;
-  margin-top: 30px;
-}
-.logo {
-  width: 60px;
-  height: 60px;
-}
-
-#derecho-reservado {
-  padding-top: 5px;
-  border-top: 0.5px solid rgba(144, 60, 120, 0.185);
-  font-family: "Outfit", sans-serif;
-}
+/* FIN HEADER */
 
 /* 
 CSS CHAT NO TOCAR */
@@ -425,24 +403,124 @@ CSS CHAT NO TOCAR */
   cursor: pointer;
 }
 
-@media(max-width:700px){
-  header{
-    flex-direction: column;
-  }
-  header ul{
-    flex-direction: column;
-  }
-  .usuario-contenedor{
-    flex-direction: column;
-  }
-  .search-box{
-    margin-top: 12px;
-  }
-  .logo-contenedor{
-    margin-bottom: 12px;
-  }
-  .header-mensajes, .chat {
-    display: none;
-  }
-  
+/* FOOTER */
+
+footer {
+  display: grid;
+  grid-template-rows: auto auto;
+  border-top: 1px solid #590e41;
+}
+
+#footerinfo-container {
+  padding: min(5vw, 40px) min(3vw, 24px);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* autofit: ajusta de forma automática el número de columnas en una cuadrícula según el espacio disponible en la pantalla, haciendo que cada columna tenga como mínimo 300px y que pueda crecer para ocupar el espacio disponible. */
+  gap: 40px;
+}
+
+#footer-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#footer-logo {
+  margin: 0 0 16px;
+}
+
+#footer-logo a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+}
+
+#footer-logo img {
+  width: 40px;
+  height: 40px;
+}
+
+#footer-logo span {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #f0e6f6;
+}
+
+#footer-description p {
+  color: #9a6090;
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.75rem;
+  margin: 0 0 16px;
+}
+
+#footer-coopyright {
+  border-top: 1px solid #590e41;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 1.5rem;
+}
+
+#footer-coopyright p {
+  color: #9a6090;
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+#footer-socialmedia {
+  display: flex;
+  gap: 10px;
+}
+
+#footer-socialmedia a {
+  border: 1px solid rgba(144, 60, 120, 0.3);
+  padding: 1em;
+  border-radius: 50%;
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.05);
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 200ms ease;
+}
+
+#footer-socialmedia .bi {
+  font-size: 1rem;
+  color: #9a6090;
+}
+
+#footer-socialmedia a:hover {
+  background-color: #220618;
+}
+
+#footer-nav {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 80px;
+}
+
+.footer-nav-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-nav-column h3 {
+  color: rgb(89, 14, 65);
+  font-family: "Outfit", sans-serif;
+  font-size: 14px;
+}
+
+.footer-nav-column a {
+  text-decoration: none;
+  color: #9a6090;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  transition: 200ms ease;
+}
+
+.footer-nav-column a:hover {
+  color: #9a6090c5;
 }
