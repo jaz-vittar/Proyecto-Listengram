@@ -416,6 +416,7 @@ footer {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* autofit: ajusta de forma automática el número de columnas en una cuadrícula según el espacio disponible en la pantalla, haciendo que cada columna tenga como mínimo 300px y que pueda crecer para ocupar el espacio disponible. */
   gap: 40px;
+  align-items: start;
 }
 
 #footer-info {
@@ -497,8 +498,9 @@ footer {
 
 #footer-nav {
   display: grid;
-  grid-template-columns: auto auto;
-  gap: 80px;
+  grid-template-columns: auto auto; 
+  gap: 120px;
+  margin: auto;
 }
 
 .footer-nav-column {
@@ -524,3 +526,5 @@ footer {
 .footer-nav-column a:hover {
   color: #9a6090c5;
 }
+
+/* FIN FOOTER */
