@@ -23,56 +23,59 @@ header {
   top: 0;
   z-index: 1000;
   border-bottom: 0.5px solid rgba(144, 60, 120, 0.185);
+  background: #0d0211be;
 }
 
-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-evenly;
-  background-color: #0d0211be;
-  backdrop-filter: blur(10px);
-  padding: 10px 24px;
-  width: 100%;
+header nav {
+  width: 80%;
+  margin: auto;
 }
 
-.logo-contenedor a {
+.bg-body-tertiary {
+  background: #0d0211be !important;
+}
+
+.navbar-brand {
   display: flex;
   align-items: center;
   gap: 10px;
-  text-decoration: none;
-  color: #ffffff;
-  font-weight: bold;
+  color: white;
+  margin-right: auto;
+  font-weight: 700;
   font-size: 18px;
-  font-family: "Outfit", sans-serif;
 }
 
-.logo-contenedor img {
-  height: 35px;
+.navbar-brand:hover {
+  color: white;
+}
+
+header .container-fluid img {
+  height: 36px;
   width: auto;
 }
 
-.nav-menu ul {
+header .navbar-nav {
   display: flex;
   align-items: center;
-  gap: 50px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
+  justify-content: center;
+  margin: auto;
+  gap: 20px;
 }
 
-.nav-menu a {
-  display: flex;
+header .nav-link {
+  display: inline-flex;
   align-items: center;
-  gap: 8px;
-  text-decoration: none;
+  justify-content: center;
+  gap: 5px;
   color: rgb(154, 96, 144);
   font-size: 14px;
-  transition: color 0.3s ease;
-  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  transition: 200ms ease;
 }
 
-.nav-menu a:hover {
-  color: #ffffff;
+.nav-link:focus,
+.nav-link:hover {
+  color: rgba(154, 96, 144, 0.692);
 }
 
 .usuario-contenedor {
@@ -143,32 +146,28 @@ header {
   display: none !important;
 }
 
-.dropdown-menu-dark {
-  background: rgb(26, 5, 32);
-  border-color: rgba(144, 60, 120, 0.3);
-  border: 2px;
-}
-
 .dropdown-divider {
   border-top: 0.5px solid rgba(144, 60, 120, 0.185);
 }
 
+/* Hamburguesa */
+.navbar-toggler {
+  border: none;
+  padding: 10px;
+  border-radius: 12px;
+  background-color: #e9e9e9;
+  transition: 0.2s ease;
+}
+
+.navbar-toggler:hover {
+  background-color: #e9e9e9;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
 @media (max-width: 700px) {
-  header {
-    flex-direction: column;
-  }
-  header ul {
-    flex-direction: column;
-  }
-  .usuario-contenedor {
-    flex-direction: column;
-  }
-  .search-box {
-    margin-top: 12px;
-  }
-  .logo-contenedor {
-    margin-bottom: 12px;
-  }
   .header-mensajes,
   .chat {
     display: none;
@@ -177,8 +176,7 @@ header {
 
 /* FIN HEADER */
 
-/* 
-CSS CHAT NO TOCAR */
+/* CSS CHAT */
 
 #abrir-chat {
   display: none;
@@ -414,7 +412,10 @@ footer {
 #footerinfo-container {
   padding: min(5vw, 40px) min(3vw, 24px);
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* autofit: ajusta de forma automática el número de columnas en una cuadrícula según el espacio disponible en la pantalla, haciendo que cada columna tenga como mínimo 300px y que pueda crecer para ocupar el espacio disponible. */
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(300px, 1fr)
+  ); /* autofit: ajusta de forma automática el número de columnas en una cuadrícula según el espacio disponible en la pantalla, haciendo que cada columna tenga como mínimo 300px y que pueda crecer para ocupar el espacio disponible. */
   gap: 40px;
   align-items: start;
 }
@@ -499,7 +500,7 @@ footer {
 
 #footer-nav {
   display: grid;
-  grid-template-columns: auto auto; 
+  grid-template-columns: auto auto;
   gap: 120px;
   margin: auto;
 }
