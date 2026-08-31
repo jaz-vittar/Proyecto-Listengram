@@ -129,11 +129,29 @@ header .nav-link {
   cursor: pointer;
 }
 
-.dropdown-menu a {
+/* DROPDOWN */
+
+header .dropdown-menu {
+  background: rgb(26, 5, 32);
+  border-color: rgba(144, 60, 120, 0.3);
+  border-radius: 12px;
+}
+
+header .dropdown-menu a {
   display: flex;
   gap: 5px;
   font-size: 14px;
   font-family: "DM Sans", sans-serif;
+}
+
+header .dropdown-menu .dropdown-item {
+    color: rgb(212, 170, 200);
+    font-family: "DM Sans", sans-serif;
+    padding: 8px 16px;
+}
+
+header .dropdown-menu .dropdown-item:hover {
+    background: #220618;
 }
 
 .perfil-dropdown button {
@@ -142,16 +160,16 @@ header .nav-link {
 }
 
 /* Quita la flechita del botón desplegable */
-.dropdown-toggle::after {
+header .dropdown-toggle::after {
   display: none !important;
 }
 
-.dropdown-divider {
+header .dropdown-divider {
   border-top: 0.5px solid rgba(144, 60, 120, 0.185);
 }
 
 /* Hamburguesa */
-.navbar-toggler {
+header .navbar-toggler {
   border: none;
   padding: 10px;
   border-radius: 12px;
@@ -159,11 +177,11 @@ header .nav-link {
   transition: 0.2s ease;
 }
 
-.navbar-toggler:hover {
+header .navbar-toggler:hover {
   background-color: #e9e9e9;
 }
 
-.navbar-toggler:focus {
+header .navbar-toggler:focus {
   box-shadow: none;
 }
 
