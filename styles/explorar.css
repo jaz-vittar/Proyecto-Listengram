@@ -125,6 +125,13 @@ body {
     border-radius: 12px;
 }
 
+.dropdown-menu a {
+  display: flex;
+  gap: 5px;
+  font-size: 14px;
+  font-family: "DM Sans", sans-serif;
+}
+
 .dropdown-menu .dropdown-item {
     color: rgb(212, 170, 200);
     font-family: "DM Sans", sans-serif;
@@ -135,4 +142,12 @@ body {
     background: #220618;
 }
 
+
+.dropdown-toggle::after {
+  display: none !important;
+}
+
+.dropdown-divider {
+  border-top: 0.5px solid rgba(144, 60, 120, 0.185);
+}
 /* FIN BUSCADOR - FILTROS DE BUSQUEDA */
