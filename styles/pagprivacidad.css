@@ -20,7 +20,7 @@ body {
     border: 1px solid rgb(34, 197, 94, 0.30);
 }
 
-h1 {
+.titulo {
     font-size: 24px;
     font-weight: 700;
     margin: 0;
@@ -50,12 +50,12 @@ h1 {
 }
 
 /* CONTENIDO */
-h2 {
+.subtitulo {
     font-size: 16px;
     font-weight: 700;
 }
 
-p {
+.texto {
     color: #8A6A94;
     font-size: 12px;
     font-weight: 400;
@@ -112,7 +112,7 @@ p {
 }
 
 /* SWITCHES */
-h5 {
+.subh5 {
     font-size: 14px;
 }
 
@@ -211,7 +211,7 @@ h5 {
 }
 
 /* BLOQUEADOS */
-h4 {
+.subh4 {
     font-size: 14px;
     font-weight: 500;
 }

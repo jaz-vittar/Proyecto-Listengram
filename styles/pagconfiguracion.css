@@ -92,7 +92,7 @@ body {
 }
 
 /* nombre perfil */
-h1 {
+.nombre {
     font-size: 16px;
 }
 
@@ -110,7 +110,7 @@ h1 {
 }
 
 /* links */
-.nav-link {
+.link-config {
     color: #8A6A94;
     padding: 4px 0;
     font-size: 12px;
@@ -118,16 +118,12 @@ h1 {
     text-decoration: none;
 }
 
-.nav-link:hover {
+.link-config:hover {
     color: #C084FC;
 }
 
-hr {
-    color: #A855F7;
-}
-
 /* CONTENIDO PRINCIPAL */
-h2 {
+.subtitulo {
     text-transform: uppercase;
     color: #C084FC;
     font-size: 14px;
