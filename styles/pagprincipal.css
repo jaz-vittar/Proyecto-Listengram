@@ -5,6 +5,7 @@ body {
 main {
   width: 70%;
   margin: auto;
+
 }
 
 section {
@@ -203,6 +204,7 @@ main .bi {
   overflow-x: auto;
   overflow-y: hidden;
   scroll-behavior: smooth;
+  max-width: 100vw;
 }
 
 .card-container::-webkit-scrollbar {
@@ -299,10 +301,20 @@ main .bi {
   gap: 4px;
 }
 
+@media (max-width: 768px) {
+  .contenedor-generos-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+
 .genero-contenedor {
   background: #21092596;
   border-radius: 12px;
-  padding: 18px 2px 15px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  height: auto;
 }
 
 .genero-contenedor h3 {
@@ -327,7 +339,7 @@ main .bi {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 2px;
-  padding: 5px;
+  width: 100%;
 }
 
 .imagenes-carousel-gd img {
@@ -372,6 +384,7 @@ main .bi {
 #carouselExampleFade {
   position: relative;
   padding-top: 25px;
+  width: 100%;
 }
 
 #carouselExampleFade .carousel-indicators {
@@ -393,8 +406,10 @@ main .bi {
 }
 
 #carouselExampleFade .carousel-inner {
-  /*  ESTO NO DEJABA USAR PADDING en LOS BOTONES DE explorar */
-  overflow: visible;
+  position: relative;
+  width: 100%;
+  height: auto;
+  overflow: auto;
 }
 
 /* Animacion del carousel */
@@ -413,6 +428,7 @@ main .bi {
   overflow-x: auto;
   overflow-y: hidden;
   scroll-behavior: smooth;
+  max-width: 100vw;
 }
 
 .container-playlist::-webkit-scrollbar {
@@ -531,6 +547,7 @@ main .bi {
   overflow-x: auto;
   overflow-y: hidden;
   scroll-behavior: smooth;
+  max-width: 100vw;
 }
 
 .container-recomendado::-webkit-scrollbar {
@@ -640,6 +657,7 @@ main .bi {
   overflow-x: auto;
   overflow-y: hidden;
   scroll-behavior: smooth;
+  max-width: 100vw;
 }
 
 .container-proxconciertos::-webkit-scrollbar {
